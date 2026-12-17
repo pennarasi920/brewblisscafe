@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Bliss Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Brew Bliss Café</h1>
+        <p>Coffee • Desserts • Good Moments</p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Welcome to Brew Bliss Café</h2>
+            <p>Every cup tells a beautiful story.</p>
+            <a href="#menu" class="main-btn">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Our Café</h2>
+        <p>
+            Brew Bliss Café is a cozy place where coffee lovers
+            can enjoy delicious coffee, fresh desserts and
+            wonderful moments with friends.
+        </p>
+    </section>
+
+    <section id="menu" class="menu">
+        <h2>Our Special Menu</h2>
+
+        <div class="menu-container">
+
+            <div class="menu-card">
+                <img src="coffee.jpg" alt="Hot Coffee">
+                <h3>Hot Coffee</h3>
+                <p>Freshly brewed aromatic coffee.</p>
+                <h4>₹120</h4>
+                <button onclick="orderItem('Hot Coffee')">Order Now</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="cake.jpg" alt="Chocolate Cake">
+                <h3>Chocolate Cake</h3>
+                <p>Rich and delicious chocolate cake.</p>
+                <h4>₹180</h4>
+                <button onclick="orderItem('Chocolate Cake')">Order Now</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="latte.jpg" alt="Creamy Latte">
+                <h3>Creamy Latte</h3>
+                <p>Smooth coffee with creamy milk.</p>
+                <h4>₹150</h4>
+                <button onclick="orderItem('Creamy Latte')">Order Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Visit Our Café</h2>
+        <p>Good coffee, great conversations and happy moments!</p>
+        <p>Email: brewbliss@example.com</p>
+        <button onclick="showContact()">Contact Us</button>
+    </section>
+
+    <footer>
+        <p>© 2026 Brew Bliss Café. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
